@@ -70,7 +70,7 @@ class Observation(models.Model):
     class Meta:
         ordering = ['-collected_at', '-id']
         indexes = [models.Index(fields=['offer', 'status', 'collected_at'])]
-        constraints = [models.CheckConstraint(condition=(Q(status='ok', price__gt=0) | Q(status='error', price__isnull=True)), name='price_only_on_success')]
+        constraints = [models.CheckConstraint(condition=(Q(status='ok', price__gt=0, price__isnull=False) | Q(status='error', price__isnull=True)), name='price_only_on_success')]
 
     @property
     def availability_label(self):
