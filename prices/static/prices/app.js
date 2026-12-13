@@ -1,0 +1,1 @@
+document.querySelectorAll('.collect-form').forEach(form=>form.addEventListener('submit',()=>{form.querySelector('button').disabled=true;form.querySelector('button').textContent='Собираем цены…';form.querySelector('.collect-status').textContent='Не закрывайте страницу. Результат появится после обхода ссылок.'}));
