@@ -1,0 +1,320 @@
+{
+  "description": "Реальные наблюдения, полученные приложением; цены могут изменяться. Время UTC.",
+  "runs": [
+    {
+      "id": 1,
+      "source": "cli",
+      "started_at": "2026-12-13 10:34:43.338497",
+      "heartbeat_at": "2026-12-13 10:35:15.741080",
+      "finished_at": "2026-12-13 10:35:15.741080",
+      "status": "completed",
+      "total": 9,
+      "success": 9,
+      "errors": 0,
+      "message": "Сбор завершён."
+    },
+    {
+      "id": 2,
+      "source": "manual",
+      "started_at": "2026-12-13 10:44:14.896763",
+      "heartbeat_at": "2026-12-13 10:44:41.430601",
+      "finished_at": "2026-12-13 10:44:41.430601",
+      "status": "completed",
+      "total": 9,
+      "success": 9,
+      "errors": 0,
+      "message": "Сбор завершён."
+    }
+  ],
+  "observations": [
+    {
+      "id": 1,
+      "name": "GROHE Eurosmart Cosmopolitan, смеситель для ванны, хром",
+      "sku": "32831000",
+      "store": "ENTERO",
+      "price": 13061,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:34:43.989718",
+      "status": "ok",
+      "source_url": "https://entero.ru/item/163800",
+      "method": "Schema.org microdata",
+      "html_sha256": "395f768c0e0e27bafd39366b3a7de37aa9c7b97d7a69b2852007becf4d145671",
+      "error": ""
+    },
+    {
+      "id": 2,
+      "name": "GROHE BauFlow, смеситель для ванны, хром",
+      "sku": "23756000",
+      "store": "ENTERO",
+      "price": 13388,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:34:45.928492",
+      "status": "ok",
+      "source_url": "https://entero.ru/item/246842",
+      "method": "Schema.org microdata",
+      "html_sha256": "37208a7090c20ff26138178c3a20db47dffa1f40b0682b058ba1364a52fa857d",
+      "error": ""
+    },
+    {
+      "id": 3,
+      "name": "GROHE BauClassic, смеситель для ванны, хром",
+      "sku": "32865000",
+      "store": "ENTERO",
+      "price": 13061,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:34:47.996248",
+      "status": "ok",
+      "source_url": "https://entero.ru/item/162869",
+      "method": "Schema.org microdata",
+      "html_sha256": "546acfdcf68a0999519b1fee5dd9e4cc779f69ca77bc752262c86815a07759a6",
+      "error": ""
+    },
+    {
+      "id": 4,
+      "name": "GROHE Eurosmart Cosmopolitan, смеситель для ванны, хром",
+      "sku": "32831000",
+      "store": "Grohe Market",
+      "price": 13652,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:34:51.584132",
+      "status": "ok",
+      "source_url": "https://grohe-market.ru/vannaya/smesiteli-dlya-vanny/smesitel-dlya-vanny-grohe-eurosmart-cosmopolitan-hrom-32831000",
+      "method": "Schema.org microdata",
+      "html_sha256": "a64ca1317433ce1a910762510c25fe04c57ee3459a046ccfbd21a3e22225ecc8",
+      "error": ""
+    },
+    {
+      "id": 5,
+      "name": "GROHE BauFlow, смеситель для ванны, хром",
+      "sku": "23756000",
+      "store": "Grohe Market",
+      "price": 10083,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:34:56.317461",
+      "status": "ok",
+      "source_url": "https://grohe-market.ru/vannaya/smesiteli-dlya-vanny/smesitel-dlya-vanny-grohe-bauflow-hrom-23756000",
+      "method": "Schema.org microdata",
+      "html_sha256": "36ea4144bb45b8fd9dbc9fc9425f1f1d3041ac4e8fd86c4c41cef613e84c6310",
+      "error": ""
+    },
+    {
+      "id": 6,
+      "name": "GROHE BauClassic, смеситель для ванны, хром",
+      "sku": "32865000",
+      "store": "Grohe Market",
+      "price": 13985,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:34:59.287834",
+      "status": "ok",
+      "source_url": "https://grohe-market.ru/vannaya/smesiteli-dlya-vanny/smesitel-dlya-vanny-grohe-bauclassic-hrom-32865000",
+      "method": "Schema.org microdata",
+      "html_sha256": "849551441c4eaf54a7a286718c85e80c3d03f5808ac7febf7b3b82f1e6a71ac5",
+      "error": ""
+    },
+    {
+      "id": 7,
+      "name": "GROHE Eurosmart Cosmopolitan, смеситель для ванны, хром",
+      "sku": "32831000",
+      "store": "Grohe Russia",
+      "price": 11590,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:35:10.521820",
+      "status": "ok",
+      "source_url": "https://grohe-russia.shop/vannaya/smesiteli-dlja-vannoj/smesitel-dlja-vanny-grohe-eurosmart-cosmopolitan-hrom.html",
+      "method": "JSON-LD Product/Offer",
+      "html_sha256": "ec49c404595be3c76e6ceb17042cfd8fee2d8b40a975ab524c5ef1a573f1baff",
+      "error": ""
+    },
+    {
+      "id": 8,
+      "name": "GROHE BauFlow, смеситель для ванны, хром",
+      "sku": "23756000",
+      "store": "Grohe Russia",
+      "price": 9990,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:35:13.138708",
+      "status": "ok",
+      "source_url": "https://grohe-russia.shop/vannaya/smesiteli-dlja-vannoj/smesitel-dlja-vanny-grohe-bauflow-hrom-2.html",
+      "method": "JSON-LD Product/Offer",
+      "html_sha256": "e15700d6692db4a0b5a86ab5415fff1b11d4649f90e7afd350ee4f16800f3ed6",
+      "error": ""
+    },
+    {
+      "id": 9,
+      "name": "GROHE BauClassic, смеситель для ванны, хром",
+      "sku": "32865000",
+      "store": "Grohe Russia",
+      "price": 12300,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:35:15.706480",
+      "status": "ok",
+      "source_url": "https://grohe-russia.shop/vannaya/smesiteli-dlja-vannoj/smesitel-dlja-vanny-grohe-bauclassic-hrom-1.html",
+      "method": "JSON-LD Product/Offer",
+      "html_sha256": "2c3b8a5d1ddaf5ab2882772925f240bdad0d91b7c5c34ff105d62afad5c2e198",
+      "error": ""
+    },
+    {
+      "id": 10,
+      "name": "GROHE Eurosmart Cosmopolitan, смеситель для ванны, хром",
+      "sku": "32831000",
+      "store": "ENTERO",
+      "price": 13061,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:15.601823",
+      "status": "ok",
+      "source_url": "https://entero.ru/item/163800",
+      "method": "Schema.org microdata",
+      "html_sha256": "b36dde6b88a74185e3e3145772c968c135ac766001974387a75070811ac9d1ed",
+      "error": ""
+    },
+    {
+      "id": 11,
+      "name": "GROHE BauFlow, смеситель для ванны, хром",
+      "sku": "23756000",
+      "store": "ENTERO",
+      "price": 13388,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:17.654069",
+      "status": "ok",
+      "source_url": "https://entero.ru/item/246842",
+      "method": "Schema.org microdata",
+      "html_sha256": "3404aeb98e0c2443be3b29be2d863d52189e15960c97e29cefc77bc99f66dfd0",
+      "error": ""
+    },
+    {
+      "id": 12,
+      "name": "GROHE BauClassic, смеситель для ванны, хром",
+      "sku": "32865000",
+      "store": "ENTERO",
+      "price": 13061,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:19.567548",
+      "status": "ok",
+      "source_url": "https://entero.ru/item/162869",
+      "method": "Schema.org microdata",
+      "html_sha256": "c38d8fc77f82160e584f049f6987a95014c81a772b156dd1a9c604b153f69ca3",
+      "error": ""
+    },
+    {
+      "id": 13,
+      "name": "GROHE Eurosmart Cosmopolitan, смеситель для ванны, хром",
+      "sku": "32831000",
+      "store": "Grohe Market",
+      "price": 13652,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:21.975850",
+      "status": "ok",
+      "source_url": "https://grohe-market.ru/vannaya/smesiteli-dlya-vanny/smesitel-dlya-vanny-grohe-eurosmart-cosmopolitan-hrom-32831000",
+      "method": "Schema.org microdata",
+      "html_sha256": "3f0105fe2193f07412101640fb16511fba4a93b77cb3c6da7d33d18e6adf6a01",
+      "error": ""
+    },
+    {
+      "id": 14,
+      "name": "GROHE BauFlow, смеситель для ванны, хром",
+      "sku": "23756000",
+      "store": "Grohe Market",
+      "price": 10083,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:24.654188",
+      "status": "ok",
+      "source_url": "https://grohe-market.ru/vannaya/smesiteli-dlya-vanny/smesitel-dlya-vanny-grohe-bauflow-hrom-23756000",
+      "method": "Schema.org microdata",
+      "html_sha256": "a968dd3c5ae9888e35681764651ffd0359978b9069c7be214abed5d983d9a03b",
+      "error": ""
+    },
+    {
+      "id": 15,
+      "name": "GROHE BauClassic, смеситель для ванны, хром",
+      "sku": "32865000",
+      "store": "Grohe Market",
+      "price": 13985,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:26.859106",
+      "status": "ok",
+      "source_url": "https://grohe-market.ru/vannaya/smesiteli-dlya-vanny/smesitel-dlya-vanny-grohe-bauclassic-hrom-32865000",
+      "method": "Schema.org microdata",
+      "html_sha256": "6ae43ea49f80526a535d8d99e3d5c8db4adbf2353e8974def06fcedd3e6ee45a",
+      "error": ""
+    },
+    {
+      "id": 16,
+      "name": "GROHE Eurosmart Cosmopolitan, смеситель для ванны, хром",
+      "sku": "32831000",
+      "store": "Grohe Russia",
+      "price": 11590,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:35.810845",
+      "status": "ok",
+      "source_url": "https://grohe-russia.shop/vannaya/smesiteli-dlja-vannoj/smesitel-dlja-vanny-grohe-eurosmart-cosmopolitan-hrom.html",
+      "method": "JSON-LD Product/Offer",
+      "html_sha256": "7b9af426a8fb71bd50913f28352f22edbe98376d17f1956f425fabec99ebb37d",
+      "error": ""
+    },
+    {
+      "id": 17,
+      "name": "GROHE BauFlow, смеситель для ванны, хром",
+      "sku": "23756000",
+      "store": "Grohe Russia",
+      "price": 9990,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:38.544617",
+      "status": "ok",
+      "source_url": "https://grohe-russia.shop/vannaya/smesiteli-dlja-vannoj/smesitel-dlja-vanny-grohe-bauflow-hrom-2.html",
+      "method": "JSON-LD Product/Offer",
+      "html_sha256": "e15700d6692db4a0b5a86ab5415fff1b11d4649f90e7afd350ee4f16800f3ed6",
+      "error": ""
+    },
+    {
+      "id": 18,
+      "name": "GROHE BauClassic, смеситель для ванны, хром",
+      "sku": "32865000",
+      "store": "Grohe Russia",
+      "price": 12300,
+      "currency": "RUB",
+      "collected_at": "2026-12-13 10:44:41.398414",
+      "status": "ok",
+      "source_url": "https://grohe-russia.shop/vannaya/smesiteli-dlja-vannoj/smesitel-dlja-vanny-grohe-bauclassic-hrom-1.html",
+      "method": "JSON-LD Product/Offer",
+      "html_sha256": "2c3b8a5d1ddaf5ab2882772925f240bdad0d91b7c5c34ff105d62afad5c2e198",
+      "error": ""
+    }
+  ],
+  "http_checks": [
+    {
+      "url": "/",
+      "status": 200,
+      "bytes": 5601
+    },
+    {
+      "url": "/history/",
+      "status": 200,
+      "bytes": 5314
+    },
+    {
+      "url": "/schedule/",
+      "status": 200,
+      "bytes": 2154
+    },
+    {
+      "url": "/products/1/",
+      "status": 200,
+      "bytes": 3640
+    },
+    {
+      "url": "/products/new/",
+      "status": 200,
+      "bytes": 1495
+    },
+    {
+      "url": "/static/prices/style.css",
+      "status": 200,
+      "bytes": 4482
+    },
+    {
+      "url": "POST /collect/",
+      "status": 200,
+      "redirect": "http://127.0.0.1:8002/"
+    }
+  ]
+}
